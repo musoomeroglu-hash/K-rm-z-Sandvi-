@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#DC143C" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="description"
+    content="Kırmızı Sandviç — Taze, Lezzetli, Her Lokmada Kalite. Bursa Nilüfer'de sandviç, pizza ve kruvasan menümüzü keşfedin." />
+  <meta name="robots" content="index, follow" />
+
+  <title>Kırmızı Sandviç | Dijital Menü</title>
+
+  <link rel="icon" type="image/png" href="/kirmizi-logo.png" />
+  <link rel="apple-touch-icon" href="/kirmizi-logo.png" />
+  <link rel="manifest" href="/manifest.json" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet" />
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+
+  <link rel="stylesheet" href="/style.css" />
+</head>
+
+<body>
+
+  <!-- ========== HERO SECTION ========== -->
+  <header id="hero" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <img src="/kirmizi-logo.png" alt="Kırmızı Gurme Logo" class="hero-logo" />
+      <p class="hero-slogan">Taze, Lezzetli, Her Lokmada Kalite</p>
+      <div class="hero-info">
+        <span class="hero-hours">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10" />
+            <path d="M12 6v6l4 2" />
+          </svg>
+          Her gün 07:00 - 16:00
+        </span>
+      </div>
+      <div class="hero-actions">
+        <a href="https://www.instagram.com/kirmizisandvic/" target="_blank" rel="noopener"
+          class="action-btn instagram-btn" aria-label="Instagram">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+          </svg>
+          <span>Instagram</span>
+        </a>
+        <a href="tel:+905001234567" class="action-btn phone-btn" aria-label="Ara">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path
+              d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" />
+          </svg>
+          <span>Ara</span>
+        </a>
+        <a href="https://maps.google.com/?q=Cumhuriyet+Mh.+Nil%C3%BCfer+Hatun+Cd.+No:52/B+Nil%C3%BCfer+Bursa"
+          target="_blank" rel="noopener" class="action-btn map-btn" aria-label="Konum">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" />
+            <circle cx="12" cy="10" r="3" />
+          </svg>
+          <span>Konum</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========== STICKY CATEGORY NAV ========== -->
+  <nav id="category-nav" class="category-nav">
+    <div class="nav-scroll">
+      <button class="nav-tab active" data-target="sandvicler">🥖 Sandviçler</button>
+      <button class="nav-tab" data-target="pizzalar">🍕 Pizzalar</button>
+      <button class="nav-tab" data-target="kruvasan-sandvic">🥐 Kruvasan</button>
+      <button class="nav-tab" data-target="tatli-kruvasan">🍫 Tatlı Kruvasan</button>
+      <button class="nav-tab" data-target="pastalar">🍰 Pastalar</button>
+      <button class="nav-tab" data-target="icecekler">☕ İçecekler</button>
+      <button class="nav-tab" data-target="soslar">🌶️ Soslar</button>
+    </div>
+  </nav>
+
+  <!-- ========== MAIN CONTENT ========== -->
+  <main>
+
+    <!-- SANDWICHES -->
+    <section id="sandvicler" class="menu-section">
+      <div class="section-hero">
+        <img src="/images/sandwich.png" alt="Sandviçler" class="section-hero-img" loading="lazy" />
+        <div class="section-hero-overlay"></div>
+        <h2 class="section-title">Sandviçler</h2>
+      </div>
+
+      <!-- KIRMIZI SANDVİÇ -->
+      <div class="subsection">
+        <h3 class="subsection-title">
+          <span class="subsection-icon">🔴</span>
+          Kırmızı Sandviç
+        </h3>
+        <img src="/images/sandwich.png" alt="Kırmızı Sandviç" class="subsection-img" loading="lazy" />
+        <p class="subsection-desc">Fransız baget ekmeğine; cheddar peyniri, kaşar peyniri, krem peynir, marul, domates,
+          közde kırmızı biber ve seçeceğiniz et</p>
+        <div class="menu-cards">
+          <div class="menu-card">
+            <div class="card-info">
+              <h4 class="card-name">Hindi Füme</h4>
+            </div>
+            <span class="card-price">220₺</span>
+          </div>
+          <div class="menu-card">
+            <div class="card-info">
+              <h4 class="card-name">Dana Jambon</h4>
+            </div>
+            <span class="card-price">240₺</span>
+          </div>
+          <div class="menu-card">
+            <div class="card-info">
+              <h4 class="card-name">Dana Füme Kaburga</h4>
+            </div>
+            <span class="card-price">290₺</span>
+          </div>
+          <div class="menu-card">
+            <div class="card-info">
+              <h4 class="card-name">Pastırma</h4>
+            </div>
+            <span class="card-price">300₺</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ANADOLU SANDVİÇ -->
+      <div class="subsection">
+        <h3 class="subsection-title">
+          <span class="subsection-icon">🏔️</span>
+          Anadolu Sandviç
+        </h3>
+        <img src="/images/anadolu.png" alt="Anadolu Sandviç" class="subsection-img" loading="lazy" />
+        <p class="subsection-desc">Fransız baget ekmeğine; fırında zeytinyağlı karışık sebze, marul, mor lahana turşusu,
+          seçeceğiniz 90gr. et</p>
+        <div class="menu-cards">
+          <div class="menu-card">
+            <div class="card-info">
+              <h4 class="card-name">Kavurma</h4>
+            </div>
+            <span class="card-price">280₺</span>
+          </div>
+          <div class="menu-card">
+            <div class="card-info">
+              <h4 class="card-name">Pastırma Kavurma</h4>
+            </div>
+            <span class="card-price">320₺</span>
+          </div>
+          <div class="menu-card">
+            <div class="card-info">
+              <h4 class="card-name">Kaşarlı Füme Kaburga</h4>
+            </div>
+            <span class="card-price">320₺</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- MANTARLI SANDVİÇ -->
+      <div class="subsection">
+        <h3 class="subsection-title">
+          <span class="subsection-icon">🍄</span>
+          Mantarlı Sandviç
+        </h3>
+        <img src="/images/mantarli.png" alt="Mantarlı Sandviç" class="subsection-img" loading="lazy" />
+        <p class="subsection-desc">Fransız baget ekmeğine; kaşar peyniri, cheddar peyniri, fırında mantar, karamelize
+          soğan, marul, domates ve seçeceğiniz (90gr.) et</p>
+        <div class="menu-cards">
+          <div class="menu-card">
+            <div class="card-info">
+              <h4 class="card-name">Kavurma</h4>
+            </div>
+            <span class="card-price">290₺</span>
+          </div>
+          <div class="menu-card">
+            <div class="card-info">
+              <h4 class="card-name">Dana Füme Kaburga</h4>
+            </div>
+            <span class="card-price">320₺</span>
+          </div>
+          <div class="menu-card">
+            <div class="card-info">
+              <h4 class="card-name">Pastırma Kavurma</h4>
+            </div>
+            <span class="card-price">330₺</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- BOL ET SANDVİÇ -->
+      <div class="subsection">
+        <h3 class="subsection-title">
+          <span class="subsection-icon">🥩</span>
+          Bol Et Sandviç
+        </h3>
+        <img src="/images/bol-et.png" alt="Bol Et Sandviç" class="subsection-img" loading="lazy" />
+        <p class="subsection-desc">Fransız baget ekmeğine; 130gr. (kavurma, füme kaburga, pastırma), karamelize soğan,
+          marul, domates ve seçeceğiniz sos</p>
+        <div class="menu-cards">
+          <div class="menu-card single-card">
+            <div class="card-info">
+              <h4 class="card-name">Bol Et Sandviç</h4>
+            </div>
+            <span class="card-price">390₺</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- AKDENİZ VEJETARYEN -->
+      <div class="subsection">
+        <h3 class="subsection-title">
+          <span class="subsection-icon">🌿</span>
+          Akdeniz Vejetaryen
+        </h3>
+        <img src="/images/vejetaryen.png" alt="Akdeniz Vejetaryen" class="subsection-img" loading="lazy" />
+        <p class="subsection-desc">Fransız baget ekmeğine; pesto sos, ezine peyniri, kaşar peyniri, mantar, közde
+          kırmızı biber, domates ve marul</p>
+        <div class="menu-cards">
+          <div class="menu-card single-card">
+            <div class="card-info">
+              <h4 class="card-name">Akdeniz Vejetaryen</h4>
+            </div>
+            <span class="card-price">200₺</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- KLASİK KAVURMALI -->
+      <div class="subsection">
+        <h3 class="subsection-title">
+          <span class="subsection-icon">🔥</span>
+          Klasik Kavurmalı
+        </h3>
+        <img src="/images/kavurma.png" alt="Klasik Kavurmalı" class="subsection-img" loading="lazy" />
+        <p class="subsection-desc">Fransız baget ekmeğine; 90gr. kavurma, kaşar peyniri, karamelize soğan, domates ve
+          marul</p>
+        <div class="menu-cards">
+          <div class="menu-card single-card">
+            <div class="card-info">
+              <h4 class="card-name">Klasik Kavurmalı</h4>
+            </div>
+            <span class="card-price">250₺</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ACILI KAVURMALI -->
+      <div class="subsection">
+        <h3 class="subsection-title">
+          <span class="subsection-icon">🌶️</span>
+          Acılı Kavurmalı
+        </h3>
+        <img src="/images/acili.png" alt="Acılı Kavurmalı" class="subsection-img" loading="lazy" />
+        <p class="subsection-desc">Fransız baget ekmeğine; 90gr. kavurma, közde kırmızı biber, kokteyl domates, marul ve
+          peri peri acı sos</p>
+        <div class="menu-cards">
+          <div class="menu-card single-card">
+            <div class="card-info">
+              <h4 class="card-name">Acılı Kavurmalı</h4>
+            </div>
+            <span class="card-price">260₺</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- GARNİTÜRLÜ KAVURMALI -->
+      <div class="subsection">
+        <h3 class="subsection-title">
+          <span class="subsection-icon">🥗</span>
+          Garnitürlü Kavurmalı
+        </h3>
+        <img src="/images/kavurma.png" alt="Garnitürlü Kavurmalı" class="subsection-img" loading="lazy" />
+        <p class="subsection-desc">Fransız baget ekmeğine; 90gr. kavurma, mayonezli garnitür, kokteyl domates ve marul
+        </p>
+        <div class="menu-cards">
+          <div class="menu-card single-card">
+            <div class="card-info">
+              <h4 class="card-name">Garnitürlü Kavurmalı</h4>
+            </div>
+            <span class="card-price">250₺</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PIZZA -->
+    <section id="pizzalar" class="menu-section">
+      <div class="section-hero">
+        <img src="/images/pizza.png" alt="Pizzalar" class="section-hero-img" loading="lazy" />
+        <div class="section-hero-overlay"></div>
+        <h2 class="section-title">Napoliten Pizza</h2>
+        <span class="section-badge">2 Kişilik · 33 cm</span>
+      </div>
+
+      <div class="menu-cards">
+        <div class="menu-card">
+          <div class="card-info">
+            <h4 class="card-name">Margarita</h4>
+            <p class="card-desc">Özel kırmızı pizza sosu, mozzarella, cherry domates</p>
+          </div>
+          <span class="card-price">380₺</span>
+        </div>
+        <div class="menu-card">
+          <div class="card-info">
+            <h4 class="card-name">Kavurmalı</h4>
+            <p class="card-desc">Özel kırmızı pizza sosu, mozzarella, kavurma ve cherry domates</p>
+          </div>
+          <span class="card-price">450₺</span>
+        </div>
+        <div class="menu-card">
+          <div class="card-info">
+            <h4 class="card-name">Bol Et</h4>
+            <p class="card-desc">Özel kırmızı pizza sosu, mozzarella, dana füme kaburga, pastırma ve kavurma</p>
+          </div>
+          <span class="card-price">550₺</span>
+        </div>
+        <div class="menu-card">
+          <div class="card-info">
+            <h4 class="card-name">Sucuklu</h4>
+            <p class="card-desc">Özel kırmızı pizza sosu, mozzarella ve dana sucuk</p>
+          </div>
+          <span class="card-price">410₺</span>
+        </div>
+        <div class="menu-card">
+          <div class="card-info">
+            <h4 class="card-name">Karışık</h4>
+            <p class="card-desc">Özel kırmızı pizza sosu, mozzarella, dana sucuk, dana jambon, mantar, közde kırmızı
+              biber, zeytin ve mısır</p>
+          </div>
+          <span class="card-price">420₺</span>
+        </div>
+        <div class="menu-card">
+          <div class="card-info">
+            <h4 class="card-name">Kaburgalı</h4>
+            <p class="card-desc">Özel kırmızı pizza sosu, mozzarella, dana füme kaburga, karamelize soğan</p>
+          </div>
+          <span class="card-price">480₺</span>
+        </div>
+        <div class="menu-card">
+          <div class="card-info">
+            <h4 class="card-name">Üç Peynirli</h4>
+            <p class="card-desc">Özel kırmızı pizza sosu, mozzarella, cheddar ve kaşar peyniri</p>
+          </div>
+          <span class="card-price">380₺</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- KRUVASAN SANDVİÇ -->
+    <section id="kruvasan-sandvic" class="menu-section">
+      <div class="section-hero">
+        <img src="/images/croissant.png" alt="Kruvasan Sandviç" class="section-hero-img" loading="lazy" />
+        <div class="section-hero-overlay"></div>
+        <h2 class="section-title">Kruvasan Sandviç</h2>
+      </div>
+
+      <p class="section-desc-global">Tereyağlı kruvasana; krem peynir, cheddar, kaşar peyniri, közde kırmızı biber ve
+        seçeceğiniz ürün</p>
+
+      <div class="menu-cards">
+        <div class="menu-card">
+          <div class="card-info">
+            <h4 class="card-name">Sade</h4>
+          </div>
+          <span class="card-price">90₺</span>
+        </div>
+        <div class="menu-card">
+          <div class="card-info">
+            <h4 class="card-name">Hindi Füme</h4>
+          </div>
+          <span class="card-price">120₺</span>
+        </div>
+        <div class="menu-card">
+          <div class="card-info">
+            <h4 class="card-name">Dana Jambon</h4>
+          </div>
+          <span class="card-price">140₺</span>
+        </div>
+        <div class="menu-card">
+          <div class="card-info">
+            <h4 class="card-name">Üç Peynir</h4>
+          </div>
+          <span class="card-price">120₺</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- TATLI KRUVASAN -->
+    <section id="tatli-kruvasan" class="menu-section">
+      <div class="section-hero">
+        <img src="/images/sweet-croissant.png" alt="Tatlı Kruvasan" class="section-hero-img" loading="lazy" />
+        <div class="section-hero-overlay"></div>
+        <h2 class="section-title">Tatlı Kruvasan</h2>
+      </div>
+
+      <p class="section-desc-global">Tereyağlı fransız kruvasan içine; pastacı kreması, eritilmiş çikolata ve
+        seçeceğiniz ürün</p>
+
+      <div class="menu-cards">
+        <div class="menu-card">
+          <div class="card-info">
+            <h4 class="card-name">Muz Çilek</h4>
+          </div>
+          <span class="card-price">160₺</span>
+        </div>
+        <div class="menu-card">
+          <div class="card-info">
+            <h4 class="card-name">Orman Meyveleri</h4>
+          </div>
+          <span class="card-price">160₺</span>
+        </div>
+        <div class="menu-card">
+          <div class="card-info">
+            <h4 class="card-name">Lotus Parçacıklı</h4>
+          </div>
+          <span class="card-price">160₺</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- PASTALAR -->
+    <section id="pastalar" class="menu-section">
+      <div class="section-hero">
+        <img src="/images/dessert.png" alt="Pastalar" class="section-hero-img" loading="lazy" />
+        <div class="section-hero-overlay"></div>
+        <h2 class="section-title">Pastalar</h2>
+      </div>
+
+      <div class="menu-cards">
+        <div class="menu-card">
+          <div class="card-info">
+            <h4 class="card-name">Cocostar Mono</h4>
+          </div>
+          <span class="card-price">170₺</span>
+        </div>
+        <div class="menu-card">
+          <div class="card-info">
+            <h4 class="card-name">Üç Çikolatalı Brownie</h4>
+          </div>
+          <span class="card-price">200₺</span>
+        </div>
+        <div class="menu-card">
+          <div class="card-info">
+            <h4 class="card-name">Belçika Çikolatalı Dilim</h4>
+          </div>
+          <span class="card-price">170₺</span>
+        </div>
+        <div class="menu-card">
+          <div class="card-info">
+            <h4 class="card-name">Yaban Mersinli Krepli Dilim</h4>
+          </div>
+          <span class="card-price">170₺</span>
+        </div>
+        <div class="menu-card">
+          <div class="card-info">
+            <h4 class="card-name">Frambuazlı Çikolatalı Pasta</h4>
+          </div>
+          <span class="card-price">180₺</span>
+        </div>
+        <div class="menu-card">
+          <div class="card-info">
+            <h4 class="card-name">Antep İncisi</h4>
+          </div>
+          <span class="card-price">190₺</span>
+        </div>
+        <div class="menu-card">
+          <div class="card-info">
+            <h4 class="card-name">Lotus Biscoff Mono</h4>
+          </div>
+          <span class="card-price">180₺</span>
+        </div>
+        <div class="menu-card">
+          <div class="card-info">
+            <h4 class="card-name">Tiramisu</h4>
+          </div>
+          <span class="card-price">160₺</span>
+        </div>
+        <div class="menu-card">
+          <div class="card-info">
+            <h4 class="card-name">Limonlu Cheesecake</h4>
+          </div>
+          <span class="card-price">150₺</span>
+        </div>
+        <div class="menu-card">
+          <div class="card-info">
+            <h4 class="card-name">Frambuazlı Cheesecake</h4>
+          </div>
+          <span class="card-price">150₺</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- İÇECEKLER -->
+    <section id="icecekler" class="menu-section">
+      <div class="section-hero">
+        <img src="/images/drinks.png" alt="İçecekler" class="section-hero-img" loading="lazy" />
+        <div class="section-hero-overlay"></div>
+        <h2 class="section-title">İçecekler</h2>
+      </div>
+
+      <div class="subsection">
+        <h3 class="subsection-title">
+          <span class="subsection-icon">❄️</span>
+          Soğuk İçecekler
+        </h3>
+        <div class="menu-cards">
+          <div class="menu-card">
+            <div class="card-info">
+              <h4 class="card-name">Sütaş Ayran</h4>
+              <p class="card-desc">280ml</p>
+            </div>
+            <span class="card-price">30₺</span>
+          </div>
+          <div class="menu-card">
+            <div class="card-info">
+              <h4 class="card-name">Kutu Coca Cola</h4>
+              <p class="card-desc">330ml</p>
+            </div>
+            <span class="card-price">70₺</span>
+          </div>
+          <div class="menu-card">
+            <div class="card-info">
+              <h4 class="card-name">Şişe Coca Cola Zero</h4>
+              <p class="card-desc">330ml</p>
+            </div>
+            <span class="card-price">70₺</span>
+          </div>
+          <div class="menu-card">
+            <div class="card-info">
+              <h4 class="card-name">Şişe Coca Cola</h4>
+              <p class="card-desc">300ml</p>
+            </div>
+            <span class="card-price">70₺</span>
+          </div>
+          <div class="menu-card">
+            <div class="card-info">
+              <h4 class="card-name">Dimes Sıkma Portakal</h4>
+              <p class="card-desc">250ml</p>
+            </div>
+            <span class="card-price">80₺</span>
+          </div>
+          <div class="menu-card">
+            <div class="card-info">
+              <h4 class="card-name">Dimes Sıkma Nar Portakal</h4>
+              <p class="card-desc">250ml</p>
+            </div>
+            <span class="card-price">80₺</span>
+          </div>
+          <div class="menu-card">
+            <div class="card-info">
+              <h4 class="card-name">Fuçetea Şeftali</h4>
+              <p class="card-desc">330ml</p>
+            </div>
+            <span class="card-price">70₺</span>
+          </div>
+          <div class="menu-card">
+            <div class="card-info">
+              <h4 class="card-name">Fuçetea Limon</h4>
+              <p class="card-desc">330ml</p>
+            </div>
+            <span class="card-price">70₺</span>
+          </div>
+          <div class="menu-card">
+            <div class="card-info">
+              <h4 class="card-name">Fuçetea Mango Ananas</h4>
+              <p class="card-desc">330ml</p>
+            </div>
+            <span class="card-price">70₺</span>
+          </div>
+          <div class="menu-card">
+            <div class="card-info">
+              <h4 class="card-name">Uludağ Premium Su</h4>
+              <p class="card-desc">400ml</p>
+            </div>
+            <span class="card-price">20₺</span>
+          </div>
+          <div class="menu-card">
+            <div class="card-info">
+              <h4 class="card-name">Kınık Soda</h4>
+              <p class="card-desc">200ml</p>
+            </div>
+            <span class="card-price">20₺</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="subsection">
+        <h3 class="subsection-title">
+          <span class="subsection-icon">☕</span>
+          Sıcak İçecekler
+        </h3>
+        <div class="menu-cards">
+          <div class="menu-card">
+            <div class="card-info">
+              <h4 class="card-name">Americano</h4>
+            </div>
+            <span class="card-price">70₺</span>
+          </div>
+          <div class="menu-card">
+            <div class="card-info">
+              <h4 class="card-name">Espresso</h4>
+            </div>
+            <span class="card-price">70₺</span>
+          </div>
+          <div class="menu-card">
+            <div class="card-info">
+              <h4 class="card-name">Dubble Espresso</h4>
+            </div>
+            <span class="card-price">100₺</span>
+          </div>
+          <div class="menu-card">
+            <div class="card-info">
+              <h4 class="card-name">Lungo</h4>
+              <p class="card-desc">Uzun çekim espresso</p>
+            </div>
+            <span class="card-price">70₺</span>
+          </div>
+          <div class="menu-card">
+            <div class="card-info">
+              <h4 class="card-name">Latte Macchiato</h4>
+            </div>
+            <span class="card-price">90₺</span>
+          </div>
+          <div class="menu-card">
+            <div class="card-info">
+              <h4 class="card-name">Türk Kahvesi</h4>
+              <p class="card-desc">Su ile servis edilir</p>
+            </div>
+            <span class="card-price">70₺</span>
+          </div>
+          <div class="menu-card">
+            <div class="card-info">
+              <h4 class="card-name">Çay</h4>
+              <p class="card-desc">Saat 14:00'a kadar servis edilir</p>
+            </div>
+            <span class="card-price">20₺</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOSLAR -->
+    <section id="soslar" class="menu-section">
+      <div class="section-hero small-hero">
+        <div class="section-hero-overlay gradient-only"></div>
+        <h2 class="section-title">Soslar</h2>
+      </div>
+
+      <div class="subsection">
+        <h3 class="subsection-title">
+          <span class="subsection-icon">✅</span>
+          Standart Soslar
+        </h3>
+        <div class="menu-cards">
+          <div class="menu-card sauce-card">
+            <div class="card-info">
+              <h4 class="card-name">Mayonezli Garnitür</h4>
+              <p class="card-desc">Standart</p>
+            </div>
+          </div>
+          <div class="menu-card sauce-card">
+            <div class="card-info">
+              <h4 class="card-name">Peri Peri Acı Sos</h4>
+            </div>
+          </div>
+          <div class="menu-card sauce-card">
+            <div class="card-info">
+              <h4 class="card-name">Sarımsaklı Mayonez</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="subsection">
+        <h3 class="subsection-title">
+          <span class="subsection-icon">⭐</span>
+          Premium Soslar
+        </h3>
+        <div class="menu-cards">
+          <div class="menu-card sauce-card premium">
+            <div class="card-info">
+              <h4 class="card-name">Trüf Mantarlı Mayonez</h4>
+            </div>
+          </div>
+          <div class="menu-card sauce-card premium">
+            <div class="card-info">
+              <h4 class="card-name">Lütenitsa</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="footer-brand">
+      <img src="/kirmizi-logo.png" alt="Kırmızı Gurme" class="footer-logo" />
+      <p class="footer-slogan">Taze, Lezzetli, Her Lokmada Kalite</p>
+    </div>
+
+    <div class="footer-actions">
+      <a href="https://www.instagram.com/kirmizisandvic/" target="_blank" rel="noopener" class="footer-action-btn ig">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+          <path
+            d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+        </svg>
+        <span>@kirmizisandvic</span>
+      </a>
+      <a href="tel:+905001234567" class="footer-action-btn tel">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path
+            d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" />
+        </svg>
+        <span>Bizi Arayın</span>
+      </a>
+      <a href="https://maps.google.com/?q=Cumhuriyet+Mh.+Nil%C3%BCfer+Hatun+Cd.+No:52/B+Nil%C3%BCfer+Bursa"
+        target="_blank" rel="noopener" class="footer-action-btn map">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" />
+          <circle cx="12" cy="10" r="3" />
+        </svg>
+        <span>Yol Tarifi Al</span>
+      </a>
+    </div>
+
+    <div class="footer-address">
+      <p>Cumhuriyet Mh. Nilüfer Hatun Cd.</p>
+      <p>No:52/B Nilüfer, Bursa</p>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Kırmızı Sandviç · Tüm hakları saklıdır</p>
+      <p class="footer-note">Tüm ürünlerimiz taze ve günlük olarak hazırlanmaktadır</p>
+    </div>
+  </footer>
+
+  <!-- BACK TO TOP -->
+  <button id="back-to-top" class="back-to-top" aria-label="Yukarı çık">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+      <path d="M18 15l-6-6-6 6" />
+    </svg>
+  </button>
+
+  <script type="module" src="/main.js"></script>
+</body>
+
+</html>
