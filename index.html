@@ -20,7 +20,8 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;1,700&display=swap"
     rel="stylesheet" />
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
@@ -77,13 +78,13 @@
   <!-- ========== STICKY CATEGORY NAV ========== -->
   <nav id="category-nav" class="category-nav">
     <div class="nav-scroll">
-      <button class="nav-tab active" data-target="sandvicler">🥖 Sandviçler</button>
-      <button class="nav-tab" data-target="pizzalar">🍕 Pizzalar</button>
-      <button class="nav-tab" data-target="kruvasan-sandvic">🥐 Kruvasan</button>
-      <button class="nav-tab" data-target="tatli-kruvasan">🍫 Tatlı Kruvasan</button>
-      <button class="nav-tab" data-target="pastalar">🍰 Pastalar</button>
-      <button class="nav-tab" data-target="icecekler">☕ İçecekler</button>
-      <button class="nav-tab" data-target="soslar">🌶️ Soslar</button>
+      <button class="nav-tab active" data-target="sandvicler">Sandviçler</button>
+      <button class="nav-tab" data-target="pizzalar">Pizzalar</button>
+      <button class="nav-tab" data-target="kruvasan-sandvic">Kruvasan</button>
+      <button class="nav-tab" data-target="tatli-kruvasan">Tatlı Kruvasan</button>
+      <button class="nav-tab" data-target="pastalar">Pastalar</button>
+      <button class="nav-tab" data-target="icecekler">İçecekler</button>
+      <button class="nav-tab" data-target="soslar">Soslar</button>
     </div>
   </nav>
 
@@ -101,7 +102,12 @@
       <!-- KIRMIZI SANDVİÇ -->
       <div class="subsection">
         <h3 class="subsection-title">
-          <span class="subsection-icon">🔴</span>
+          <span class="subsection-icon icon-red"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <circle cx="12" cy="12" r="4" />
+              <path
+                d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83" />
+            </svg></span>
           Kırmızı Sandviç
         </h3>
         <img src="/images/sandwich.png" alt="Kırmızı Sandviç" class="subsection-img" loading="lazy" />
@@ -138,7 +144,11 @@
       <!-- ANADOLU SANDVİÇ -->
       <div class="subsection">
         <h3 class="subsection-title">
-          <span class="subsection-icon">🏔️</span>
+          <span class="subsection-icon icon-warm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <path d="M12 2L2 22h20L12 2z" />
+              <path d="M12 10v5" />
+            </svg></span>
           Anadolu Sandviç
         </h3>
         <img src="/images/anadolu.png" alt="Anadolu Sandviç" class="subsection-img" loading="lazy" />
@@ -169,7 +179,11 @@
       <!-- MANTARLI SANDVİÇ -->
       <div class="subsection">
         <h3 class="subsection-title">
-          <span class="subsection-icon">🍄</span>
+          <span class="subsection-icon icon-warm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <path d="M12 4C7 4 3 7.5 3 11h18c0-3.5-4-7-9-7z" />
+              <rect x="10" y="11" width="4" height="9" rx="1" />
+            </svg></span>
           Mantarlı Sandviç
         </h3>
         <img src="/images/mantarli.png" alt="Mantarlı Sandviç" class="subsection-img" loading="lazy" />
@@ -200,7 +214,11 @@
       <!-- BOL ET SANDVİÇ -->
       <div class="subsection">
         <h3 class="subsection-title">
-          <span class="subsection-icon">🥩</span>
+          <span class="subsection-icon icon-red"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <path
+                d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" />
+            </svg></span>
           Bol Et Sandviç
         </h3>
         <img src="/images/bol-et.png" alt="Bol Et Sandviç" class="subsection-img" loading="lazy" />
@@ -219,7 +237,11 @@
       <!-- AKDENİZ VEJETARYEN -->
       <div class="subsection">
         <h3 class="subsection-title">
-          <span class="subsection-icon">🌿</span>
+          <span class="subsection-icon icon-green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <path d="M17 8C8 10 5.9 16.17 3.82 21.34L5.71 22l1-2.3A4.49 4.49 0 018 20c4 0 8.68-3.3 12-12" />
+              <path d="M2 12s2-3 7-3" />
+            </svg></span>
           Akdeniz Vejetaryen
         </h3>
         <img src="/images/vejetaryen.png" alt="Akdeniz Vejetaryen" class="subsection-img" loading="lazy" />
@@ -238,7 +260,11 @@
       <!-- KLASİK KAVURMALI -->
       <div class="subsection">
         <h3 class="subsection-title">
-          <span class="subsection-icon">🔥</span>
+          <span class="subsection-icon icon-fire"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <path
+                d="M12 22c-4.97 0-9-2.69-9-6 0-3.05 2.33-4.62 4-5.5-.67 1.12 0 3 1.5 3.5C9 15 8 12 8.5 9.5c.5-2.5 3.5-5 3.5-7.5 2 3 4 5.5 4 8.5 0 1-.5 2-1 2.5 1.5-.5 2.17-2.38 1.5-3.5 1.67.88 4 2.45 4 5.5 0 3.31-4.03 6-9 6z" />
+            </svg></span>
           Klasik Kavurmalı
         </h3>
         <img src="/images/kavurma.png" alt="Klasik Kavurmalı" class="subsection-img" loading="lazy" />
@@ -257,7 +283,10 @@
       <!-- ACILI KAVURMALI -->
       <div class="subsection">
         <h3 class="subsection-title">
-          <span class="subsection-icon">🌶️</span>
+          <span class="subsection-icon icon-fire"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+            </svg></span>
           Acılı Kavurmalı
         </h3>
         <img src="/images/acili.png" alt="Acılı Kavurmalı" class="subsection-img" loading="lazy" />
@@ -276,7 +305,10 @@
       <!-- GARNİTÜRLÜ KAVURMALI -->
       <div class="subsection">
         <h3 class="subsection-title">
-          <span class="subsection-icon">🥗</span>
+          <span class="subsection-icon icon-gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14l-5-4.87 6.91-1.01z" />
+            </svg></span>
           Garnitürlü Kavurmalı
         </h3>
         <img src="/images/kavurma.png" alt="Garnitürlü Kavurmalı" class="subsection-img" loading="lazy" />
@@ -510,7 +542,10 @@
 
       <div class="subsection">
         <h3 class="subsection-title">
-          <span class="subsection-icon">❄️</span>
+          <span class="subsection-icon icon-cool"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <path d="M12 2v20M17 7l-5 5-5-5M17 17l-5-5-5 5M2 12h20" />
+            </svg></span>
           Soğuk İçecekler
         </h3>
         <div class="menu-cards">
@@ -596,7 +631,11 @@
 
       <div class="subsection">
         <h3 class="subsection-title">
-          <span class="subsection-icon">☕</span>
+          <span class="subsection-icon icon-coffee"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <path d="M18 8h1a4 4 0 010 8h-1M2 8h16v9a4 4 0 01-4 4H6a4 4 0 01-4-4V8z" />
+              <path d="M6 1v3M10 1v3M14 1v3" />
+            </svg></span>
           Sıcak İçecekler
         </h3>
         <div class="menu-cards">
@@ -658,7 +697,11 @@
 
       <div class="subsection">
         <h3 class="subsection-title">
-          <span class="subsection-icon">✅</span>
+          <span class="subsection-icon icon-warm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <circle cx="12" cy="12" r="10" />
+              <path d="M8 12l3 3 5-5" />
+            </svg></span>
           Standart Soslar
         </h3>
         <div class="menu-cards">
@@ -683,7 +726,11 @@
 
       <div class="subsection">
         <h3 class="subsection-title">
-          <span class="subsection-icon">⭐</span>
+          <span class="subsection-icon icon-gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg></span>
           Premium Soslar
         </h3>
         <div class="menu-cards">
