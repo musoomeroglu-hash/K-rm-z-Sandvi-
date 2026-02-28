@@ -8,30 +8,49 @@ const sections = document.querySelectorAll('.menu-section');
 const categoryNav = document.getElementById('category-nav');
 const backToTop = document.getElementById('back-to-top');
 
-// ========== SMOOTH SCROLL ON TAB TAP ==========
-// Use manual scrollTo instead of scrollIntoView to avoid conflicts
+// ========== SCROLL LOCK ==========
+// Prevents IntersectionObserver from fighting with programmatic scroll
+let programmaticScroll = false;
+let scrollTimer = null;
+
+function lockScroll() {
+    programmaticScroll = true;
+    clearTimeout(scrollTimer);
+    // Unlock after scroll animation finishes (~800ms is safe for smooth scroll)
+    scrollTimer = setTimeout(() => {
+        programmaticScroll = false;
+    }, 900);
+}
+
+// ========== TAB TAP → SCROLL TO SECTION ==========
 navTabs.forEach(tab => {
     tab.addEventListener('click', () => {
         const targetId = tab.dataset.target;
         const target = document.getElementById(targetId);
         if (!target) return;
 
-        // Calculate position accounting for sticky nav
+        // Lock observer immediately
+        lockScroll();
+
+        // Update active tab immediately (don't wait for observer)
+        navTabs.forEach(t => t.classList.toggle('active', t === tab));
+
+        // Scroll the nav bar to show this tab (instant, not smooth)
+        tab.scrollIntoView({ behavior: 'instant', block: 'nearest', inline: 'center' });
+
+        // Calculate target position
         const navHeight = categoryNav.getBoundingClientRect().height;
         const targetTop = target.getBoundingClientRect().top + window.scrollY - navHeight - 12;
 
-        window.scrollTo({
-            top: targetTop,
-            behavior: 'smooth'
-        });
+        // Scroll to section
+        window.scrollTo({ top: targetTop, behavior: 'smooth' });
     });
 });
 
 // ========== ACTIVE TAB HIGHLIGHT (IntersectionObserver) ==========
-let isManualScroll = false;
-
 const navObserver = new IntersectionObserver((entries) => {
-    if (isManualScroll) return;
+    // Skip entirely during programmatic scroll
+    if (programmaticScroll) return;
 
     entries.forEach(entry => {
         if (entry.isIntersecting) {
@@ -40,8 +59,8 @@ const navObserver = new IntersectionObserver((entries) => {
                 const isActive = tab.dataset.target === id;
                 tab.classList.toggle('active', isActive);
                 if (isActive) {
-                    // Auto-scroll the nav bar to show the active tab
-                    tab.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+                    // Scroll nav bar to show active tab — INSTANT to avoid fighting
+                    tab.scrollIntoView({ behavior: 'instant', block: 'nearest', inline: 'center' });
                 }
             });
         }
@@ -66,13 +85,9 @@ backToTop.addEventListener('click', () => {
 });
 
 // ========== SCROLL REVEAL ANIMATIONS ==========
-// Only add animation classes AFTER initial layout is stable
-// This prevents hidden elements from breaking scroll calculations
 function initRevealAnimations() {
     const cards = document.querySelectorAll('.menu-card');
 
-    // Apply reveal-ready class to cards (NOT to section-hero or subsection
-    // since those contain scroll targets and must remain visible)
     cards.forEach(card => {
         card.classList.add('reveal-ready');
     });
@@ -80,7 +95,6 @@ function initRevealAnimations() {
     const revealObserver = new IntersectionObserver((entries) => {
         entries.forEach(entry => {
             if (entry.isIntersecting) {
-                // Add a tiny stagger based on position within parent
                 const siblings = Array.from(entry.target.parentElement.children);
                 const index = siblings.indexOf(entry.target);
                 entry.target.style.transitionDelay = `${index * 0.04}s`;
@@ -97,7 +111,6 @@ function initRevealAnimations() {
     cards.forEach(el => revealObserver.observe(el));
 }
 
-// Delay reveal init so initial page layout isn't affected
 requestAnimationFrame(() => {
     requestAnimationFrame(() => {
         initRevealAnimations();
@@ -110,7 +123,6 @@ function initGSAP() {
 
     gsap.registerPlugin(ScrollTrigger);
 
-    // Section heroes: parallax-like scale
     document.querySelectorAll('.section-hero-img').forEach(img => {
         gsap.fromTo(img,
             { scale: 1.1 },
@@ -127,7 +139,6 @@ function initGSAP() {
         );
     });
 
-    // Section titles slide-in
     document.querySelectorAll('.section-title').forEach(title => {
         gsap.fromTo(title,
             { x: -20, opacity: 0 },
@@ -146,7 +157,6 @@ function initGSAP() {
     });
 }
 
-// Wait for GSAP to load (deferred script)
 if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', () => {
         setTimeout(initGSAP, 150);
@@ -158,8 +168,6 @@ if (document.readyState === 'loading') {
 // ========== SERVICE WORKER REGISTRATION ==========
 if ('serviceWorker' in navigator) {
     window.addEventListener('load', () => {
-        navigator.serviceWorker.register('/sw.js').catch(() => {
-            // SW registration failed — continue without offline support
-        });
+        navigator.serviceWorker.register('/sw.js').catch(() => { });
     });
 }
